@@ -8,15 +8,22 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraftforge.network.NetworkEvent;
 import org.mod.industrialtech_ae.common.menu.BulkFluidTankMenu;
+import org.mod.nova_core.nlib.network.message.Message;
 
 import java.util.function.Supplier;
 
-public class FluidSyncPacket {
+public class FluidSyncPacket extends Message<FluidSyncPacket> {
     private final BlockPos pos;
     private final CompoundTag fluidTag;
     private final long amount;
     private final CompoundTag filterTag;
     private final boolean online;
+
+    // Конструктор-прототип (нужен для регистрации); приведения типов обязательны,
+    // т.к. есть второй, приватный, конструктор с CompoundTag
+    public FluidSyncPacket() {
+        this(BlockPos.ZERO, (AEFluidKey) null, 0L, (AEFluidKey) null, false);
+    }
 
     public FluidSyncPacket(BlockPos pos, AEFluidKey fluid, long amount, AEFluidKey filter, boolean online) {
         this.pos = pos;
@@ -34,7 +41,8 @@ public class FluidSyncPacket {
         this.online = online;
     }
 
-    public static void encode(FluidSyncPacket msg, FriendlyByteBuf buf) {
+    @Override
+    public void write(FluidSyncPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
         buf.writeNbt(msg.fluidTag);
         buf.writeLong(msg.amount);
@@ -42,11 +50,13 @@ public class FluidSyncPacket {
         buf.writeBoolean(msg.online);
     }
 
-    public static FluidSyncPacket decode(FriendlyByteBuf buf) {
+    @Override
+    public FluidSyncPacket read(FriendlyByteBuf buf) {
         return new FluidSyncPacket(buf.readBlockPos(), buf.readNbt(), buf.readLong(), buf.readNbt(), buf.readBoolean());
     }
 
-    public static void handle(FluidSyncPacket msg, Supplier<NetworkEvent.Context> ctx) {
+    @Override
+    public void onMessage(FluidSyncPacket msg, Supplier<NetworkEvent.Context> ctx) {
         (ctx.get()).enqueueWork(() -> {
             Minecraft mc = Minecraft.getInstance();
             if (mc.player != null) {

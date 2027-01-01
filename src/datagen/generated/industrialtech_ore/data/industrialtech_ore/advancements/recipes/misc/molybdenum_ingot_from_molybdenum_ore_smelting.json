@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_molybdenum_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:molybdenum_ore"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:molybdenum_ingot_from_molybdenum_ore_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_molybdenum_ore",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:molybdenum_ingot_from_molybdenum_ore_smelting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

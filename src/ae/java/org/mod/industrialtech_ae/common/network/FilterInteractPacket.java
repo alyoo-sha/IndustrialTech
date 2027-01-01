@@ -10,25 +10,34 @@ import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.fluids.FluidUtil;
 import net.minecraftforge.network.NetworkEvent;
 import org.mod.industrialtech_ae.common.entity.BulkFluidTankBlockEntity;
+import org.mod.nova_core.nlib.network.message.Message;
 
 import java.util.function.Supplier;
 
-public class FilterInteractPacket {
+public class FilterInteractPacket extends Message<FilterInteractPacket> {
     private final BlockPos pos;
+
+    // Конструктор-прототип (нужен для регистрации)
+    public FilterInteractPacket() {
+        this(BlockPos.ZERO);
+    }
 
     public FilterInteractPacket(BlockPos pos) {
         this.pos = pos;
     }
 
-    public static void encode(FilterInteractPacket msg, FriendlyByteBuf buf) {
+    @Override
+    public void write(FilterInteractPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
     }
 
-    public static FilterInteractPacket decode(FriendlyByteBuf buf) {
+    @Override
+    public FilterInteractPacket read(FriendlyByteBuf buf) {
         return new FilterInteractPacket(buf.readBlockPos());
     }
 
-    public static void handle(FilterInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
+    @Override
+    public void onMessage(FilterInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
         (ctx.get()).enqueueWork(() -> {
             ServerPlayer player = (ctx.get()).getSender();
             if (player != null) {

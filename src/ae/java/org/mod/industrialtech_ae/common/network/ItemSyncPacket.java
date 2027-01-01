@@ -8,15 +8,22 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 import net.minecraftforge.network.NetworkEvent;
+import org.mod.nova_core.nlib.network.message.Message;
 
 import java.util.function.Supplier;
 
-public class ItemSyncPacket {
+public class ItemSyncPacket extends Message<ItemSyncPacket> {
     private final BlockPos pos;
     private final CompoundTag itemTag;
     private final long amount;
     private final CompoundTag filterTag;
     private final boolean online;
+
+    // Конструктор-прототип (нужен для регистрации); приведения типов обязательны,
+    // т.к. есть второй, приватный, конструктор с CompoundTag
+    public ItemSyncPacket() {
+        this(BlockPos.ZERO, (AEItemKey) null, 0L, (AEItemKey) null, false);
+    }
 
     public ItemSyncPacket(BlockPos pos, AEItemKey item, long amount, AEItemKey filter, boolean online) {
         this.pos = pos;
@@ -34,7 +41,8 @@ public class ItemSyncPacket {
         this.online = online;
     }
 
-    public static void encode(ItemSyncPacket msg, FriendlyByteBuf buf) {
+    @Override
+    public void write(ItemSyncPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
         buf.writeNbt(msg.itemTag);
         buf.writeLong(msg.amount);
@@ -42,11 +50,13 @@ public class ItemSyncPacket {
         buf.writeBoolean(msg.online);
     }
 
-    public static ItemSyncPacket decode(FriendlyByteBuf buf) {
+    @Override
+    public ItemSyncPacket read(FriendlyByteBuf buf) {
         return new ItemSyncPacket(buf.readBlockPos(), buf.readNbt(), buf.readLong(), buf.readNbt(), buf.readBoolean());
     }
 
-    public static void handle(ItemSyncPacket msg, Supplier<NetworkEvent.Context> ctx) {
+    @Override
+    public void onMessage(ItemSyncPacket msg, Supplier<NetworkEvent.Context> ctx) {
         (ctx.get()).enqueueWork(() -> {
             Minecraft mc = Minecraft.getInstance();
             if (mc.player != null) {

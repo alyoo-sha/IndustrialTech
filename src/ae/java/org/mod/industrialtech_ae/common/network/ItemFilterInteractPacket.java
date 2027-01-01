@@ -9,25 +9,34 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.network.NetworkEvent;
 import org.mod.industrialtech_ae.common.entity.BulkItemChestBlockEntity;
+import org.mod.nova_core.nlib.network.message.Message;
 
 import java.util.function.Supplier;
 
-public class ItemFilterInteractPacket {
+public class ItemFilterInteractPacket extends Message<ItemFilterInteractPacket> {
     private final BlockPos pos;
+
+    // Конструктор-прототип (нужен для регистрации)
+    public ItemFilterInteractPacket() {
+        this(BlockPos.ZERO);
+    }
 
     public ItemFilterInteractPacket(BlockPos pos) {
         this.pos = pos;
     }
 
-    public static void encode(ItemFilterInteractPacket msg, FriendlyByteBuf buf) {
+    @Override
+    public void write(ItemFilterInteractPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
     }
 
-    public static ItemFilterInteractPacket decode(FriendlyByteBuf buf) {
+    @Override
+    public ItemFilterInteractPacket read(FriendlyByteBuf buf) {
         return new ItemFilterInteractPacket(buf.readBlockPos());
     }
 
-    public static void handle(ItemFilterInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
+    @Override
+    public void onMessage(ItemFilterInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
         (ctx.get()).enqueueWork(() -> {
             ServerPlayer player = (ctx.get()).getSender();
             if (player != null) {

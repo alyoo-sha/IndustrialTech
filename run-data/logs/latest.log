@@ -1,137 +1,159 @@
-[08нояб.2026 19:52:20.803] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\n4471\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.20, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --all, --mod, industrialtech, --mod, industrialtech_ae, --mod, industrialtech_crafting, --mod, industrialtech_ore, --output, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\datagen\generated, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\main\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ae\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\crafting\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ore\resources, --mixin.config, industrialtech.mixins.json, --mixin.config, industrialtech_ae.mixins.json, --mixin.config, industrialtech_crafting.mixins.json, --mixin.config, industrialtech_ore.mixins.json]
-[08нояб.2026 19:52:20.808] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.20.1 by Microsoft; OS Windows 11 arch amd64 version 10.0
-[08нояб.2026 19:52:20.959] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
-[08нояб.2026 19:52:21.032] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/n4471/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
-[08нояб.2026 19:52:21.390] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.20\c354b21002937b393c4f86163a98dccdf1d51e72\javafmllanguage-1.20.1-47.4.20.jar is missing mods.toml file
-[08нояб.2026 19:52:21.395] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.20\865d75f8c18329ddb31db5856701ab86609108b5\lowcodelanguage-1.20.1-47.4.20.jar is missing mods.toml file
-[08нояб.2026 19:52:21.400] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.20\af599930362212ae937e392709f49047e6abbbf\mclanguage-1.20.1-47.4.20.jar is missing mods.toml file
-[08нояб.2026 19:52:21.405] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.20\e8cc697c69f3911e76caa2f005d9486597cd7448\fmlcore-1.20.1-47.4.20.jar is missing mods.toml file
-[08нояб.2026 19:52:22.917] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select two dependency jars from JarJar which have the same identification: Mod File:  and Mod File: . Using Mod File: 
-[08нояб.2026 19:52:22.918] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: ae2addonlib. Using Mod File: C:\Users\n4471\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\ae2addonlib-1366135\7668681_mapped_parchment_2023.09.03-1.20.1\ae2addonlib-1366135-7668681_mapped_parchment_2023.09.03-1.20.1.jar
-[08нояб.2026 19:52:22.918] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 9 dependencies adding them to mods collection
-[08нояб.2026 19:52:31.777] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
-[08нояб.2026 19:52:31.945] [main/ERROR] [mixin/]: Mixin config ae2omnicells.mixins.json does not specify "minVersion" property
-[08нояб.2026 19:52:32.127] [main/ERROR] [mixin/]: Mixin config ae2cs.mixins.json does not specify "minVersion" property
-[08нояб.2026 19:52:32.297] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [lumien.chunkanimator.MixinConnector]
-[08нояб.2026 19:52:32.302] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\n4471\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --all, --mod, industrialtech, --mod, industrialtech_ae, --mod, industrialtech_crafting, --mod, industrialtech_ore, --output, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\datagen\generated, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\main\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ae\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\crafting\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ore\resources]
-[08нояб.2026 19:52:32.314] [main/WARN] [mixin/]: Reference map 'industrialtech.refmap.json' for industrialtech.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:32.335] [main/WARN] [mixin/]: Reference map 'industrialtech_ae.refmap.json' for industrialtech_ae.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:32.340] [main/WARN] [mixin/]: Reference map 'industrialtech_crafting.refmap.json' for industrialtech_crafting.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:32.346] [main/WARN] [mixin/]: Reference map 'industrialtech_ore.refmap.json' for industrialtech_ore.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:32.769] [main/INFO] [mixin/]: Remapping refMap emi_patternizer.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.772] [main/INFO] [mixin/]: Remapping refMap cucumber.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.775] [main/INFO] [mixin/]: Remapping refMap sodiumextras-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.778] [main/INFO] [mixin/]: Remapping refMap rechiseled.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.780] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.786] [main/INFO] [mixin/]: Remapping refMap ae2_ftbquest_detector.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.789] [main/WARN] [mixin/]: Reference map '${mod_id}.refmap.json' for infinitypatternprovider.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:32.795] [main/INFO] [mixin/]: Remapping refMap fusion.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.799] [main/INFO] [mixin/]: Remapping refMap sodiumoptionsapi-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.802] [main/INFO] [mixin/]: Remapping refMap myotus.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.804] [main/INFO] [mixin/]: Remapping refMap makeae2better.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.807] [main/INFO] [mixin/]: Remapping refMap ae2_label_view_cell.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:32.817] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 129 options available, 0 override(s) found
-[08нояб.2026 19:52:32.820] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Searching for graphics cards...
-[08нояб.2026 19:52:33.149] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=AMD, name=AMD Radeon (TM) Graphics, version=DriverVersion=31.0.21925.1001]
-[08нояб.2026 19:52:33.167] [main/INFO] [mixin/]: Remapping refMap embeddium-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.172] [main/INFO] [mixin/]: Remapping refMap sodiumdynamiclights-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.180] [main/INFO] [mixin/]: Remapping refMap emi-xplat-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.188] [main/INFO] [mixin/]: Remapping refMap fasterblockplacement.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.194] [main/INFO] [mixin/]: Remapping refMap jeirender.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.221] [main/INFO] [mixin/]: Remapping refMap ae2_toggleable_view_cell.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.225] [main/WARN] [mixin/]: Reference map 'configuration.refmap.json' for configuration.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:33.233] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.238] [main/INFO] [mixin/]: Remapping refMap ae2.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.245] [main/INFO] [mixin/]: Remapping refMap ae2fct.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.255] [main/INFO] [mixin/]: Remapping refMap extendedae_plus-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.258] [main/INFO] [mixin/]: Remapping refMap ae2ao.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.263] [main/INFO] [mixin/]: Remapping refMap aea.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.265] [main/INFO] [mixin/]: Remapping refMap AEInfinityBooster.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.268] [main/INFO] [mixin/]: Remapping refMap ae2_auto_pattern_upload.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.270] [main/INFO] [mixin/]: Remapping refMap mixins.ae2things.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.272] [main/INFO] [mixin/]: Remapping refMap appliedenoughitems.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.274] [main/INFO] [mixin/]: Remapping refMap supermartijn642corelib.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.279] [main/INFO] [mixin/]: Remapping refMap merequester.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.284] [main/INFO] [mixin/]: Remapping refMap chunkanimatorembeddiumcompat.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.287] [main/INFO] [mixin/]: Remapping refMap curios.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.290] [main/INFO] [mixin/]: Remapping refMap mixins.expandedae.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.299] [main/WARN] [mixin/]: Reference map 'personalmesystem.refmap.json' for personalmesystem.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:33.302] [main/INFO] [mixin/]: Remapping refMap ae2additions.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.304] [main/INFO] [mixin/]: Remapping refMap aehelpers_more.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.309] [main/INFO] [mixin/]: Remapping refMap sodiumoptionsmodcompat-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.312] [main/INFO] [mixin/]: Remapping refMap fulleng.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.314] [main/INFO] [mixin/]: Remapping refMap patternprovidersave.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.317] [main/WARN] [mixin/]: Reference map 'ME-Beam-Former.refmap.json' for me_beam_former.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:33.320] [main/INFO] [mixin/]: Remapping refMap architectury-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.322] [main/INFO] [mixin/]: Remapping refMap architectury-common-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.325] [main/INFO] [mixin/]: Remapping refMap ae2wtlib.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.328] [main/INFO] [mixin/]: Remapping refMap mixins.aae.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.332] [main/INFO] [mixin/]: Remapping refMap wcwt.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.339] [main/INFO] [mixin/]: Remapping refMap megacells.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.342] [main/INFO] [mixin/]: Remapping refMap megacells.forge.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.344] [main/INFO] [mixin/]: Remapping refMap ae2_mega_things.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.365] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.369] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.374] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.378] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.382] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.386] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.389] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.392] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.396] [main/INFO] [mixin/]: Remapping refMap mixins.codechickenlib.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.398] [main/INFO] [mixin/]: Remapping refMap mixins.brandonscore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.400] [main/INFO] [mixin/]: Remapping refMap mixins.draconicevolution.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.403] [main/WARN] [mixin/]: Reference map 'ccapplied.refmap.json' for ccapplied.mixins.json could not be read. If this is a development environment you can ignore this message
-[08нояб.2026 19:52:33.407] [main/INFO] [mixin/]: Remapping refMap ae2tb.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.409] [main/INFO] [mixin/]: Remapping refMap ae2ct.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.526] [main/INFO] [mixin/]: Remapping refMap chunkanimator.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
-[08нояб.2026 19:52:33.944] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/task/FluidTask (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.task.FluidTask)
-[08нояб.2026 19:52:33.944] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.task.FluidTask was not found ae2_ftbquest_detector.mixins.json:FluidTaskMixin
-[08нояб.2026 19:52:33.948] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/task/ItemTask (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.task.ItemTask)
-[08нояб.2026 19:52:33.949] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.task.ItemTask was not found ae2_ftbquest_detector.mixins.json:ItemTaskMixin
-[08нояб.2026 19:52:33.952] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/task/Task (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.task.Task)
-[08нояб.2026 19:52:33.953] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.task.Task was not found ae2_ftbquest_detector.mixins.json:TaskMixin
-[08нояб.2026 19:52:33.967] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/TeamData (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.TeamData)
-[08нояб.2026 19:52:33.967] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.TeamData was not found ae2_ftbquest_detector.mixins.json:TeamDataMixin
-[08нояб.2026 19:52:34.197] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/ArrayLightDataCache (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.ArrayLightDataCache)
-[08нояб.2026 19:52:34.202] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/flat/FlatLightPipeline (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.flat.FlatLightPipeline)
-[08нояб.2026 19:52:34.206] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/LightDataAccess (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.LightDataAccess)
-[08нояб.2026 19:52:34.229] [main/WARN] [mixin/]: Error loading class: net/fabricmc/fabric/impl/client/indigo/renderer/aocalc/AoCalculator (java.lang.ClassNotFoundException: net.fabricmc.fabric.impl.client.indigo.renderer.aocalc.AoCalculator)
-[08нояб.2026 19:52:35.904] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/FillRecipeBasePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.FillRecipeBasePacket)
-[08нояб.2026 19:52:35.908] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/ETFillCraftingGridFromRecipePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.ETFillCraftingGridFromRecipePacket)
-[08нояб.2026 19:52:35.911] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/ETFillSmithingGridFromRecipePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.ETFillSmithingGridFromRecipePacket)
-[08нояб.2026 19:52:35.914] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/ETFillStonecutterGridFromRecipePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.ETFillStonecutterGridFromRecipePacket)
-[08нояб.2026 19:52:35.917] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/menu/ETTerminalBaseMenu (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.menu.ETTerminalBaseMenu)
-[08нояб.2026 19:52:35.935] [main/WARN] [mixin/]: Error loading class: blusunrize/immersiveengineering/api/wires/GlobalWireNetwork (java.lang.ClassNotFoundException: blusunrize.immersiveengineering.api.wires.GlobalWireNetwork)
-[08нояб.2026 19:52:35.935] [main/WARN] [mixin/]: @Mixin target blusunrize.immersiveengineering.api.wires.GlobalWireNetwork was not found mixins.epp.json:MixinGlobalWireNetwork
-[08нояб.2026 19:52:36.122] [main/WARN] [mixin/]: Error loading class: com/direwolf20/buildinggadgets2/common/network/packets/PacketUpdateTemplateManager (java.lang.ClassNotFoundException: com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager)
-[08нояб.2026 19:52:36.123] [main/WARN] [mixin/]: @Mixin target com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager was not found aea.mixins.json:buildinggadgets2.PacketUpdateTemplateManagerAccessor
-[08нояб.2026 19:52:36.127] [main/WARN] [mixin/]: Error loading class: com/direwolf20/buildinggadgets2/common/network/packets/PacketUpdateTemplateManager (java.lang.ClassNotFoundException: com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager)
-[08нояб.2026 19:52:36.127] [main/WARN] [mixin/]: @Mixin target com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager was not found aea.mixins.json:buildinggadgets2.PacketUpdateTemplateManagerMixin
-[08нояб.2026 19:52:36.132] [main/WARN] [mixin/]: Error loading class: com/direwolf20/buildinggadgets2/common/containers/customhandler/TemplateManagerHandler (java.lang.ClassNotFoundException: com.direwolf20.buildinggadgets2.common.containers.customhandler.TemplateManagerHandler)
-[08нояб.2026 19:52:36.132] [main/WARN] [mixin/]: @Mixin target com.direwolf20.buildinggadgets2.common.containers.customhandler.TemplateManagerHandler was not found aea.mixins.json:buildinggadgets2.TemplateManagerHandlerMixin
-[08нояб.2026 19:52:36.135] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbultimine/FTBUltimine (java.lang.ClassNotFoundException: dev.ftb.mods.ftbultimine.FTBUltimine)
-[08нояб.2026 19:52:36.135] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbultimine.FTBUltimine was not found aea.mixins.json:ftbultimine.FTBUltimineMixin
-[08нояб.2026 19:52:36.138] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbultimine/utils/forge/PlatformMethodsImpl (java.lang.ClassNotFoundException: dev.ftb.mods.ftbultimine.utils.forge.PlatformMethodsImpl)
-[08нояб.2026 19:52:36.139] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbultimine.utils.forge.PlatformMethodsImpl was not found aea.mixins.json:ftbultimine.PlatformMethodsImplMixin
-[08нояб.2026 19:52:36.267] [main/WARN] [mixin/]: Error loading class: dynamic_fps/impl/DynamicFPSMod (java.lang.ClassNotFoundException: dynamic_fps.impl.DynamicFPSMod)
-[08нояб.2026 19:52:36.267] [main/WARN] [mixin/]: @Mixin target dynamic_fps.impl.DynamicFPSMod was not found mixins.sodiumoptionsmodcompat.json:DynamicFPSConfigAccessor
-[08нояб.2026 19:52:36.330] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepCuriosItemLocatorMixin, target=com.extendedae_plus.menu.locator.CuriosItemLocator, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
-[08нояб.2026 19:52:36.335] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepOpenCraftFromJeiC2SPacketMixin, target=com.extendedae_plus.network.crafting.OpenCraftFromJeiC2SPacket, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
-[08нояб.2026 19:52:36.341] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepPullFromJeiOrCraftC2SPacketMixin, target=com.extendedae_plus.network.PullFromJeiOrCraftC2SPacket, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
-[08нояб.2026 19:52:36.373] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepInputEventsMixin, target=com.extendedae_plus.client.InputEvents, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
-[08нояб.2026 19:52:36.374] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.jei.WcwtJeiBookmarkInputHandlerMixin, target=mezz.jei.gui.input.handlers.BookmarkInputHandler, modId=jei, modLoaded=true, classPresent=false, apply=true
-[08нояб.2026 19:52:36.675] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/ArrayLightDataCache (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.ArrayLightDataCache)
-[08нояб.2026 19:52:36.680] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/ArrayLightDataCache (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.ArrayLightDataCache)
-[08нояб.2026 19:52:36.684] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/flat/FlatLightPipeline (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.flat.FlatLightPipeline)
-[08нояб.2026 19:52:36.688] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/flat/FlatLightPipeline (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.flat.FlatLightPipeline)
-[08нояб.2026 19:52:36.691] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/LightDataAccess (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.LightDataAccess)
-[08нояб.2026 19:52:36.695] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/LightDataAccess (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.LightDataAccess)
-[08нояб.2026 19:52:36.983] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[08нояб.2026 19:52:37.349] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [industrialtech_ore, industrialtech, industrialtech_crafting, industrialtech_ae]
-[08нояб.2026 19:52:42.279] [main/WARN] [AE2:C/]: Unable to find class com.simibubi.create.foundation.ponder.PonderWorld. Integration with PonderJS disabled.
-[08нояб.2026 19:52:45.049] [main/WARN] [mixin/]: Mixin apply failed extendedae_plus.mixins.json:ae2.autopattern.PatternProviderLogicContainsRedirectMixin -> appeng.helpers.patternprovider.PatternProviderLogic: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$patternsContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$zod001$eap$patternsContains(Ljava/util/List;Ljava/lang/Object;)Z -> Prepare]
-org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$patternsContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$zod001$eap$patternsContains(Ljava/util/List;Ljava/lang/Object;)Z -> Prepare]
+[20дек.2026 14:13:34.877] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatauserdev, --assetIndex, 5, --assetsDir, C:\Users\n4471\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.20, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --all, --mod, industrialtech, --mod, industrialtech_ae, --mod, industrialtech_crafting, --mod, industrialtech_ore, --output, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\datagen\generated, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\main\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ae\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\crafting\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ore\resources, --mixin.config, industrialtech.mixins.json, --mixin.config, industrialtech_ae.mixins.json, --mixin.config, industrialtech_crafting.mixins.json, --mixin.config, industrialtech_ore.mixins.json]
+[20дек.2026 14:13:34.905] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.20.1 by Microsoft; OS Windows 11 arch amd64 version 10.0
+[20дек.2026 14:13:35.199] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatauserdev
+[20дек.2026 14:13:35.363] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/n4471/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[20дек.2026 14:13:36.106] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.20\c354b21002937b393c4f86163a98dccdf1d51e72\javafmllanguage-1.20.1-47.4.20.jar is missing mods.toml file
+[20дек.2026 14:13:36.116] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.20\865d75f8c18329ddb31db5856701ab86609108b5\lowcodelanguage-1.20.1-47.4.20.jar is missing mods.toml file
+[20дек.2026 14:13:36.126] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.20\af599930362212ae937e392709f49047e6abbbf\mclanguage-1.20.1-47.4.20.jar is missing mods.toml file
+[20дек.2026 14:13:36.137] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\n4471\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.20\e8cc697c69f3911e76caa2f005d9486597cd7448\fmlcore-1.20.1-47.4.20.jar is missing mods.toml file
+[20дек.2026 14:13:39.748] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select two dependency jars from JarJar which have the same identification: Mod File:  and Mod File: . Using Mod File: 
+[20дек.2026 14:13:39.751] [main/WARN] [net.minecraftforge.jarjar.selection.JarSelector/]: Attempted to select a dependency jar for JarJar which was passed in as source: ae2addonlib. Using Mod File: C:\Users\n4471\.gradle\caches\forge_gradle\deobf_dependencies\curse\maven\ae2addonlib-1366135\7668681_mapped_parchment_2023.09.03-1.20.1\ae2addonlib-1366135-7668681_mapped_parchment_2023.09.03-1.20.1.jar
+[20дек.2026 14:13:39.751] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 10 dependencies adding them to mods collection
+[20дек.2026 14:14:02.873] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[20дек.2026 14:14:03.172] [main/ERROR] [mixin/]: Mixin config ae2omnicells.mixins.json does not specify "minVersion" property
+[20дек.2026 14:14:03.619] [main/ERROR] [mixin/]: Mixin config ae2cs.mixins.json does not specify "minVersion" property
+[20дек.2026 14:14:03.851] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [lumien.chunkanimator.MixinConnector]
+[20дек.2026 14:14:03.860] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatauserdev' with arguments [--gameDir, ., --assetsDir, C:\Users\n4471\.gradle\caches\forge_gradle\assets, --assetIndex, 5, --all, --mod, industrialtech, --mod, industrialtech_ae, --mod, industrialtech_crafting, --mod, industrialtech_ore, --output, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\datagen\generated, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\main\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ae\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\crafting\resources, --existing, C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech\src\ore\resources]
+[20дек.2026 14:14:03.876] [main/WARN] [mixin/]: Reference map 'industrialtech.refmap.json' for industrialtech.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:03.894] [main/WARN] [mixin/]: Reference map 'industrialtech_ae.refmap.json' for industrialtech_ae.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:03.902] [main/WARN] [mixin/]: Reference map 'industrialtech_crafting.refmap.json' for industrialtech_crafting.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:03.908] [main/WARN] [mixin/]: Reference map 'industrialtech_ore.refmap.json' for industrialtech_ore.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:04.399] [main/INFO] [mixin/]: Remapping refMap emi_patternizer.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.407] [main/INFO] [mixin/]: Remapping refMap cucumber.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.416] [main/INFO] [mixin/]: Remapping refMap sodiumextras-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.423] [main/INFO] [mixin/]: Remapping refMap rechiseled.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.440] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.458] [main/INFO] [mixin/]: Remapping refMap ae2_ftbquest_detector.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.467] [main/WARN] [mixin/]: Reference map '${mod_id}.refmap.json' for infinitypatternprovider.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:04.487] [main/INFO] [mixin/]: Remapping refMap fusion.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.497] [main/INFO] [mixin/]: Remapping refMap sodiumoptionsapi-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.506] [main/INFO] [mixin/]: Remapping refMap myotus.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.513] [main/INFO] [mixin/]: Remapping refMap makeae2better.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.523] [main/INFO] [mixin/]: Remapping refMap ae2_label_view_cell.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:04.553] [main/INFO] [Embeddium/]: Loaded configuration file for Embeddium: 131 options available, 3 override(s) found
+[20дек.2026 14:14:04.559] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Searching for graphics cards...
+[20дек.2026 14:14:04.980] [main/INFO] [Embeddium-GraphicsAdapterProbe/]: Found graphics card: GraphicsAdapterInfo[vendor=AMD, name=AMD Radeon (TM) Graphics, version=DriverVersion=31.0.21925.1001]
+[20дек.2026 14:14:05.025] [main/INFO] [mixin/]: Remapping refMap embeddium-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.033] [main/INFO] [mixin/]: Remapping refMap sodiumdynamiclights-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.049] [main/INFO] [mixin/]: Remapping refMap emi-xplat-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.064] [main/INFO] [mixin/]: Remapping refMap fasterblockplacement.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.072] [main/INFO] [mixin/]: Remapping refMap jeirender.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.103] [main/INFO] [mixin/]: Remapping refMap ae2_toggleable_view_cell.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.110] [main/WARN] [mixin/]: Reference map 'configuration.refmap.json' for configuration.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:05.125] [main/INFO] [mixin/]: Remapping refMap jade.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.134] [main/INFO] [mixin/]: Remapping refMap ae2.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.149] [main/INFO] [mixin/]: Remapping refMap ae2fct.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.168] [main/INFO] [mixin/]: Remapping refMap extendedae_plus-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.175] [main/INFO] [mixin/]: Remapping refMap ae2ao.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.186] [main/INFO] [mixin/]: Remapping refMap aea.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.193] [main/INFO] [mixin/]: Remapping refMap AEInfinityBooster.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.201] [main/INFO] [mixin/]: Remapping refMap ae2_auto_pattern_upload.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.207] [main/INFO] [mixin/]: Remapping refMap mixins.ae2things.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.215] [main/INFO] [mixin/]: Remapping refMap appliedenoughitems.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.221] [main/INFO] [mixin/]: Remapping refMap supermartijn642corelib.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.232] [main/INFO] [mixin/]: Remapping refMap merequester.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.245] [main/INFO] [mixin/]: Remapping refMap chunkanimatorembeddiumcompat.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.251] [main/INFO] [mixin/]: Remapping refMap curios.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.262] [main/INFO] [mixin/]: Remapping refMap mixins.expandedae.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.281] [main/WARN] [mixin/]: Reference map 'personalmesystem.refmap.json' for personalmesystem.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:05.290] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.299] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.307] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.314] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.322] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.332] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.343] [main/INFO] [mixin/]: Remapping refMap sodiumCompatibility-oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.355] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.366] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.378] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.390] [main/INFO] [mixin/]: Remapping refMap oculus-mixins-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.398] [main/INFO] [mixin/]: Remapping refMap ae2additions.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.410] [main/INFO] [mixin/]: Remapping refMap aehelpers_more.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.426] [main/INFO] [mixin/]: Remapping refMap sodiumoptionsmodcompat-forge-1.20.1-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.437] [main/INFO] [mixin/]: Remapping refMap fulleng.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.447] [main/INFO] [mixin/]: Remapping refMap patternprovidersave.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.461] [main/WARN] [mixin/]: Reference map 'ME-Beam-Former.refmap.json' for me_beam_former.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:05.474] [main/INFO] [mixin/]: Remapping refMap architectury-forge-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.481] [main/INFO] [mixin/]: Remapping refMap architectury-common-refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.489] [main/INFO] [mixin/]: Remapping refMap ae2wtlib.mixins.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.499] [main/INFO] [mixin/]: Remapping refMap mixins.aae.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.510] [main/INFO] [mixin/]: Remapping refMap wcwt.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.530] [main/INFO] [mixin/]: Remapping refMap megacells.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.540] [main/INFO] [mixin/]: Remapping refMap megacells.forge.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.549] [main/INFO] [mixin/]: Remapping refMap ae2_mega_things.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.607] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.622] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.644] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.655] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.663] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.673] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.682] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.691] [main/INFO] [mixin/]: Remapping refMap ferritecore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.701] [main/INFO] [mixin/]: Remapping refMap mixins.codechickenlib.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.707] [main/INFO] [mixin/]: Remapping refMap mixins.brandonscore.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.714] [main/INFO] [mixin/]: Remapping refMap mixins.draconicevolution.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.723] [main/WARN] [mixin/]: Reference map 'ccapplied.refmap.json' for ccapplied.mixins.json could not be read. If this is a development environment you can ignore this message
+[20дек.2026 14:14:05.731] [main/INFO] [mixin/]: Remapping refMap ae2tb.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.741] [main/INFO] [mixin/]: Remapping refMap ae2ct.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:05.947] [main/INFO] [mixin/]: Remapping refMap chunkanimator.refmap.json using C:\Users\n4471\OneDrive\Документы\My_mods\IndustrialTech/build/createSrgToMcp/output.srg
+[20дек.2026 14:14:06.683] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/task/FluidTask (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.task.FluidTask)
+[20дек.2026 14:14:06.683] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.task.FluidTask was not found ae2_ftbquest_detector.mixins.json:FluidTaskMixin
+[20дек.2026 14:14:06.692] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/task/ItemTask (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.task.ItemTask)
+[20дек.2026 14:14:06.692] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.task.ItemTask was not found ae2_ftbquest_detector.mixins.json:ItemTaskMixin
+[20дек.2026 14:14:06.700] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/task/Task (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.task.Task)
+[20дек.2026 14:14:06.700] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.task.Task was not found ae2_ftbquest_detector.mixins.json:TaskMixin
+[20дек.2026 14:14:06.708] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbquests/quest/TeamData (java.lang.ClassNotFoundException: dev.ftb.mods.ftbquests.quest.TeamData)
+[20дек.2026 14:14:06.708] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbquests.quest.TeamData was not found ae2_ftbquest_detector.mixins.json:TeamDataMixin
+[20дек.2026 14:14:07.170] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/ArrayLightDataCache (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.ArrayLightDataCache)
+[20дек.2026 14:14:07.182] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/flat/FlatLightPipeline (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.flat.FlatLightPipeline)
+[20дек.2026 14:14:07.191] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/LightDataAccess (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.LightDataAccess)
+[20дек.2026 14:14:07.233] [main/WARN] [mixin/]: Error loading class: net/fabricmc/fabric/impl/client/indigo/renderer/aocalc/AoCalculator (java.lang.ClassNotFoundException: net.fabricmc.fabric.impl.client.indigo.renderer.aocalc.AoCalculator)
+[20дек.2026 14:14:10.281] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/FillRecipeBasePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.FillRecipeBasePacket)
+[20дек.2026 14:14:10.290] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/ETFillCraftingGridFromRecipePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.ETFillCraftingGridFromRecipePacket)
+[20дек.2026 14:14:10.297] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/ETFillSmithingGridFromRecipePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.ETFillSmithingGridFromRecipePacket)
+[20дек.2026 14:14:10.304] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/network/serverbound/ETFillStonecutterGridFromRecipePacket (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.network.serverbound.ETFillStonecutterGridFromRecipePacket)
+[20дек.2026 14:14:10.313] [main/WARN] [mixin/]: Error loading class: me/myogoo/extendedterminal/menu/ETTerminalBaseMenu (java.lang.ClassNotFoundException: me.myogoo.extendedterminal.menu.ETTerminalBaseMenu)
+[20дек.2026 14:14:10.338] [main/WARN] [mixin/]: Error loading class: blusunrize/immersiveengineering/api/wires/GlobalWireNetwork (java.lang.ClassNotFoundException: blusunrize.immersiveengineering.api.wires.GlobalWireNetwork)
+[20дек.2026 14:14:10.338] [main/WARN] [mixin/]: @Mixin target blusunrize.immersiveengineering.api.wires.GlobalWireNetwork was not found mixins.epp.json:MixinGlobalWireNetwork
+[20дек.2026 14:14:10.579] [main/WARN] [mixin/]: Error loading class: com/direwolf20/buildinggadgets2/common/network/packets/PacketUpdateTemplateManager (java.lang.ClassNotFoundException: com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager)
+[20дек.2026 14:14:10.579] [main/WARN] [mixin/]: @Mixin target com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager was not found aea.mixins.json:buildinggadgets2.PacketUpdateTemplateManagerAccessor
+[20дек.2026 14:14:10.589] [main/WARN] [mixin/]: Error loading class: com/direwolf20/buildinggadgets2/common/network/packets/PacketUpdateTemplateManager (java.lang.ClassNotFoundException: com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager)
+[20дек.2026 14:14:10.589] [main/WARN] [mixin/]: @Mixin target com.direwolf20.buildinggadgets2.common.network.packets.PacketUpdateTemplateManager was not found aea.mixins.json:buildinggadgets2.PacketUpdateTemplateManagerMixin
+[20дек.2026 14:14:10.596] [main/WARN] [mixin/]: Error loading class: com/direwolf20/buildinggadgets2/common/containers/customhandler/TemplateManagerHandler (java.lang.ClassNotFoundException: com.direwolf20.buildinggadgets2.common.containers.customhandler.TemplateManagerHandler)
+[20дек.2026 14:14:10.596] [main/WARN] [mixin/]: @Mixin target com.direwolf20.buildinggadgets2.common.containers.customhandler.TemplateManagerHandler was not found aea.mixins.json:buildinggadgets2.TemplateManagerHandlerMixin
+[20дек.2026 14:14:10.604] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbultimine/FTBUltimine (java.lang.ClassNotFoundException: dev.ftb.mods.ftbultimine.FTBUltimine)
+[20дек.2026 14:14:10.604] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbultimine.FTBUltimine was not found aea.mixins.json:ftbultimine.FTBUltimineMixin
+[20дек.2026 14:14:10.610] [main/WARN] [mixin/]: Error loading class: dev/ftb/mods/ftbultimine/utils/forge/PlatformMethodsImpl (java.lang.ClassNotFoundException: dev.ftb.mods.ftbultimine.utils.forge.PlatformMethodsImpl)
+[20дек.2026 14:14:10.611] [main/WARN] [mixin/]: @Mixin target dev.ftb.mods.ftbultimine.utils.forge.PlatformMethodsImpl was not found aea.mixins.json:ftbultimine.PlatformMethodsImplMixin
+[20дек.2026 14:14:11.108] [main/WARN] [mixin/]: Error loading class: dynamic_fps/impl/DynamicFPSMod (java.lang.ClassNotFoundException: dynamic_fps.impl.DynamicFPSMod)
+[20дек.2026 14:14:11.109] [main/WARN] [mixin/]: @Mixin target dynamic_fps.impl.DynamicFPSMod was not found mixins.sodiumoptionsmodcompat.json:DynamicFPSConfigAccessor
+[20дек.2026 14:14:11.197] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepCuriosItemLocatorMixin, target=com.extendedae_plus.menu.locator.CuriosItemLocator, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
+[20дек.2026 14:14:11.205] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepOpenCraftFromJeiC2SPacketMixin, target=com.extendedae_plus.network.crafting.OpenCraftFromJeiC2SPacket, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
+[20дек.2026 14:14:11.212] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepPullFromJeiOrCraftC2SPacketMixin, target=com.extendedae_plus.network.PullFromJeiOrCraftC2SPacket, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
+[20дек.2026 14:14:11.242] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.eaep.WcwtEaepInputEventsMixin, target=com.extendedae_plus.client.InputEvents, modId=extendedae_plus, modLoaded=true, classPresent=false, apply=true
+[20дек.2026 14:14:11.243] [main/INFO] [wcwt/]: WCWT compat mixin check: mixin=com.lhy.wcwt.mixin.compat.jei.WcwtJeiBookmarkInputHandlerMixin, target=mezz.jei.gui.input.handlers.BookmarkInputHandler, modId=jei, modLoaded=true, classPresent=false, apply=true
+[20дек.2026 14:14:11.462] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.world.sky.WorldRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.462] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.world.sky.ClientWorldMixin' as rule 'mixin.features.render.world.sky' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.462] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.world.sky.BackgroundRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.468] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.gui.font.GlyphRendererMixin' as rule 'mixin.features.render.gui.font' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.468] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.gui.font.FontSetMixin' as rule 'mixin.features.render.gui.font' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.469] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.entity.shadows.EntityRenderDispatcherMixin' as rule 'mixin.features.render.entity' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.469] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.entity.remove_streams.ModelPartMixin' as rule 'mixin.features.render.entity' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.470] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.entity.remove_streams.HierarchicalModelMixin' as rule 'mixin.features.render.entity' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.470] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.entity.fast_render.ModelPartMixin' as rule 'mixin.features.render.entity' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.471] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.entity.fast_render.CuboidMixin' as rule 'mixin.features.render.entity' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.471] [main/WARN] [Embeddium/]: Force-disabling mixin 'features.render.entity.cull.EntityRendererMixin' as rule 'mixin.features.render.entity' (added by mods [oculus]) disables it and children
+[20дек.2026 14:14:11.635] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/ArrayLightDataCache (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.ArrayLightDataCache)
+[20дек.2026 14:14:11.644] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/ArrayLightDataCache (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.ArrayLightDataCache)
+[20дек.2026 14:14:11.654] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/flat/FlatLightPipeline (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.flat.FlatLightPipeline)
+[20дек.2026 14:14:11.665] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/flat/FlatLightPipeline (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.flat.FlatLightPipeline)
+[20дек.2026 14:14:11.673] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/LightDataAccess (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.LightDataAccess)
+[20дек.2026 14:14:11.680] [main/WARN] [mixin/]: Error loading class: net/caffeinemc/mods/sodium/client/model/light/data/LightDataAccess (java.lang.ClassNotFoundException: net.caffeinemc.mods.sodium.client.model.light.data.LightDataAccess)
+[20дек.2026 14:14:12.408] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[20дек.2026 14:14:12.959] [main/INFO] [net.minecraftforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [industrialtech_ore, industrialtech, industrialtech_crafting, industrialtech_ae]
+[20дек.2026 14:14:22.890] [main/WARN] [AE2:C/]: Unable to find class com.simibubi.create.foundation.ponder.PonderWorld. Integration with PonderJS disabled.
+[20дек.2026 14:14:25.953] [main/WARN] [mixin/]: Mixin apply failed extendedae_plus.mixins.json:ae2.autopattern.PatternProviderLogicContainsRedirectMixin -> appeng.helpers.patternprovider.PatternProviderLogic: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$patternsContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$znk001$eap$patternsContains(Ljava/util/List;Ljava/lang/Object;)Z -> Prepare]
+org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$patternsContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$znk001$eap$patternsContains(Ljava/util/List;Ljava/lang/Object;)Z -> Prepare]
 	at org.spongepowered.asm.mixin.injection.code.Injector.findTargetNodes(Injector.java:305) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4]
 	at org.spongepowered.asm.mixin.injection.code.Injector.find(Injector.java:240) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4]
 	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.prepare(InjectionInfo.java:421) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4]
@@ -162,7 +184,7 @@ org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At(
 	at appeng.core.definitions.AEParts.createPart(AEParts.java:125) ~[ae2-15.4.10_mapped_parchment_2023.09.03-1.20.1.jar:?]
 	at appeng.core.definitions.AEParts.<clinit>(AEParts.java:107) ~[ae2-15.4.10_mapped_parchment_2023.09.03-1.20.1.jar:?]
 	at appeng.core.AppEngBootstrap.runEarlyStartup(AppEngBootstrap.java:74) ~[ae2-15.4.10_mapped_parchment_2023.09.03-1.20.1.jar:?]
-	at net.minecraft.server.Bootstrap.handler$zlg000$initRegistries(Bootstrap.java:541) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraft.server.Bootstrap.handler$zkn000$initRegistries(Bootstrap.java:541) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
 	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:61) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
 	at net.minecraftforge.data.loading.DatagenModLoader.begin(DatagenModLoader.java:42) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
 	at net.minecraft.data.Main.main(Main.java:90) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
@@ -182,8 +204,8 @@ org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At(
 	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
 	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
 	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
-[08нояб.2026 19:52:45.091] [main/WARN] [mixin/]: Mixin apply failed extendedae_plus.mixins.json:ae2.helpers.patternprovider.PatternProviderLogicAdvancedMixin -> appeng.helpers.patternprovider.PatternProviderLogic: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$redirectBlockingContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$zoj001$eap$redirectBlockingContains(Lappeng/helpers/patternprovider/PatternProviderTarget;Ljava/util/Set;Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z -> Prepare]
-org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$redirectBlockingContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$zoj001$eap$redirectBlockingContains(Lappeng/helpers/patternprovider/PatternProviderTarget;Ljava/util/Set;Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z -> Prepare]
+[20дек.2026 14:14:26.019] [main/WARN] [mixin/]: Mixin apply failed extendedae_plus.mixins.json:ae2.helpers.patternprovider.PatternProviderLogicAdvancedMixin -> appeng.helpers.patternprovider.PatternProviderLogic: org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$redirectBlockingContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$zoa001$eap$redirectBlockingContains(Lappeng/helpers/patternprovider/PatternProviderTarget;Ljava/util/Set;Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z -> Prepare]
+org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At("INVOKE") on appeng/helpers/patternprovider/PatternProviderLogic::eap$redirectBlockingContains with priority 1000 cannot inject into appeng/helpers/patternprovider/PatternProviderLogic::pushPattern(Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z merged by lu.kolja.expandedae.mixin.patternprovider.MixinPatternProviderLogic with priority 1001 [ -> redirect$zoa001$eap$redirectBlockingContains(Lappeng/helpers/patternprovider/PatternProviderTarget;Ljava/util/Set;Lappeng/api/crafting/IPatternDetails;[Lappeng/api/stacks/KeyCounter;)Z -> Prepare]
 	at org.spongepowered.asm.mixin.injection.code.Injector.findTargetNodes(Injector.java:305) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4]
 	at org.spongepowered.asm.mixin.injection.code.Injector.find(Injector.java:240) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4]
 	at org.spongepowered.asm.mixin.injection.struct.InjectionInfo.prepare(InjectionInfo.java:421) ~[mixin-0.8.5.jar:0.8.5+Jenkins-b310.git-155314e6e91465dad727e621a569906a410cd6f4]
@@ -214,7 +236,7 @@ org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At(
 	at appeng.core.definitions.AEParts.createPart(AEParts.java:125) ~[ae2-15.4.10_mapped_parchment_2023.09.03-1.20.1.jar:?]
 	at appeng.core.definitions.AEParts.<clinit>(AEParts.java:107) ~[ae2-15.4.10_mapped_parchment_2023.09.03-1.20.1.jar:?]
 	at appeng.core.AppEngBootstrap.runEarlyStartup(AppEngBootstrap.java:74) ~[ae2-15.4.10_mapped_parchment_2023.09.03-1.20.1.jar:?]
-	at net.minecraft.server.Bootstrap.handler$zlg000$initRegistries(Bootstrap.java:541) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
+	at net.minecraft.server.Bootstrap.handler$zkn000$initRegistries(Bootstrap.java:541) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
 	at net.minecraft.server.Bootstrap.bootStrap(Bootstrap.java:61) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
 	at net.minecraftforge.data.loading.DatagenModLoader.begin(DatagenModLoader.java:42) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
 	at net.minecraft.data.Main.main(Main.java:90) ~[forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar:?]
@@ -234,22 +256,23 @@ org.spongepowered.asm.mixin.injection.throwables.InvalidInjectionException: @At(
 	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar:?]
 	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar:?]
 	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
-[08нояб.2026 19:52:45.195] [main/INFO] [com.almostreliable.merequester.MERequester/]: Registering content
-[08нояб.2026 19:52:46.257] [modloading-worker-0/INFO] [IndustrialTech/]: Initialised block
-[08нояб.2026 19:52:46.940] [modloading-worker-0/INFO] [IndustrialTech: AE/]: Initialised block
-[08нояб.2026 19:52:47.037] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: Just Enough Items (version: 15.20.0.133)
-[08нояб.2026 19:52:47.038] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: EMI (version: 1.1.24+1.20.1+forge)
-[08нояб.2026 19:52:47.040] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: AE2WTLib (version: 15.3.3-forge)
-[08нояб.2026 19:52:47.040] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: AE2 Fluid Crafting Terminal (version: 15.0.2)
-[08нояб.2026 19:52:47.041] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: AE2 Tangible Bookmarks (version: 15.0.2)
-[08нояб.2026 19:52:47.048] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.20, for MC 1.20.1 with MCP 20230612.114412
-[08нояб.2026 19:52:47.112] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.20 Initialized
-[08нояб.2026 19:52:47.127] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
-[08нояб.2026 19:52:47.127] [modloading-worker-0/ERROR] [Embeddium/]: Failed to update fingerprint
+[20дек.2026 14:14:26.217] [main/INFO] [com.almostreliable.merequester.MERequester/]: Registering content
+[20дек.2026 14:14:28.890] [modloading-worker-0/ERROR] [Embeddium-MixinTaintDetector/]: Mod mixin into Embeddium internals detected. This instance is now tainted. The Embeddium team does not provide any guarantee of support for issues encountered while such mods are installed.
+[20дек.2026 14:14:28.891] [modloading-worker-0/WARN] [Embeddium-MixinTaintDetector/]: Mod(s) [oculus] are modifying Embeddium class me.jellysquid.mods.sodium.client.gui.SodiumGameOptions, which may cause instability.
+[20дек.2026 14:14:28.999] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: Just Enough Items (version: 15.20.0.133)
+[20дек.2026 14:14:29.005] [modloading-worker-0/INFO] [IndustrialTech: AE/]: Initialised block
+[20дек.2026 14:14:29.007] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: EMI (version: 1.1.24+1.20.1+forge)
+[20дек.2026 14:14:29.009] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: AE2WTLib (version: 15.3.3-forge)
+[20дек.2026 14:14:29.011] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: AE2 Fluid Crafting Terminal (version: 15.0.2)
+[20дек.2026 14:14:29.012] [modloading-worker-0/INFO] [me.myogoo.myotus.util.mod.ModIntegrationManager/]: Integration enabled for: AE2 Tangible Bookmarks (version: 15.0.2)
+[20дек.2026 14:14:29.252] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.20, for MC 1.20.1 with MCP 20230612.114412
+[20дек.2026 14:14:29.257] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.20 Initialized
+[20дек.2026 14:14:29.302] [modloading-worker-0/WARN] [software.bernie.geckolib.GeckoLib/]: Minecraft.getInstance() was null, could not register reload listeners
+[20дек.2026 14:14:29.302] [modloading-worker-0/ERROR] [Embeddium/]: Failed to update fingerprint
 java.lang.NullPointerException: Cannot invoke "net.minecraft.client.Minecraft.getUser()" because the return value of "net.minecraft.client.Minecraft.getInstance()" is null
-	at me.jellysquid.mods.sodium.client.data.fingerprint.FingerprintMeasure.create(FingerprintMeasure.java:19) ~[embeddium-908741-5681725_mapped_parchment_2023.09.03-1.20.1.jar%23259!/:?]
-	at me.jellysquid.mods.sodium.client.SodiumClientMod.updateFingerprint(SodiumClientMod.java:108) ~[embeddium-908741-5681725_mapped_parchment_2023.09.03-1.20.1.jar%23259!/:?]
-	at me.jellysquid.mods.sodium.client.SodiumClientMod.<init>(SodiumClientMod.java:48) ~[embeddium-908741-5681725_mapped_parchment_2023.09.03-1.20.1.jar%23259!/:?]
+	at me.jellysquid.mods.sodium.client.data.fingerprint.FingerprintMeasure.create(FingerprintMeasure.java:19) ~[embeddium-UTbfe5d1_mapped_parchment_2023.09.03-1.20.1.jar%23278!/:?]
+	at me.jellysquid.mods.sodium.client.SodiumClientMod.updateFingerprint(SodiumClientMod.java:108) ~[embeddium-UTbfe5d1_mapped_parchment_2023.09.03-1.20.1.jar%23278!/:?]
+	at me.jellysquid.mods.sodium.client.SodiumClientMod.<init>(SodiumClientMod.java:48) ~[embeddium-UTbfe5d1_mapped_parchment_2023.09.03-1.20.1.jar%23278!/:?]
 	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
 	at jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
 	at jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
@@ -264,140 +287,215 @@ java.lang.NullPointerException: Cannot invoke "net.minecraft.client.Minecraft.ge
 	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1655) ~[?:?]
 	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1622) ~[?:?]
 	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:165) ~[?:?]
-[08нояб.2026 19:52:47.177] [modloading-worker-0/ERROR] [Embeddium-MixinTaintDetector/]: Mod mixin into Embeddium internals detected. This instance is now tainted. The Embeddium team does not provide any guarantee of support for issues encountered while such mods are installed.
-[08нояб.2026 19:52:47.178] [modloading-worker-0/WARN] [Embeddium-MixinTaintDetector/]: Mod(s) [sodiumoptionsapi] are modifying Embeddium class me.jellysquid.mods.sodium.client.gui.SodiumOptionsGUI, which may cause instability.
-[08нояб.2026 19:52:47.815] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered makeae2better config for auto-sync function
-[08нояб.2026 19:52:47.858] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered configuration config for auto-sync function
-[08нояб.2026 19:52:47.918] [modloading-worker-0/INFO] [org.mod.industrialtech_ae.integration.guidebook.IFPATGuide/]: Registered GuideME guide industrialtech_ae:book
-[08нояб.2026 19:52:47.998] [modloading-worker-0/INFO] [com.jykito.appliedvoltex.AppliedVoltex/]: Applied Voltex initializing — AE2 addon loaded.
-[08нояб.2026 19:52:48.139] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered extendedae_plus config for auto-sync function
-[08нояб.2026 19:52:48.201] [modloading-worker-0/INFO] [lu.kolja.expandedae.Expandedae/]: Initialised blocks.
-[08нояб.2026 19:52:48.268] [modloading-worker-0/INFO] [lu.kolja.expandedae.Expandedae/]: Initialised items.
-[08нояб.2026 19:52:48.838] [modloading-worker-0/INFO] [moakiee.Ae2Overclocked/]: AE2 Overclocked initialized.
-[08нояб.2026 19:52:48.910] [modloading-worker-0/INFO] [BrandonsCore/]: Knock Knock...
-[08нояб.2026 19:52:48.910] [modloading-worker-0/WARN] [draconicevolution/]: Reactor detonation initiated.
-[08нояб.2026 19:52:48.910] [modloading-worker-0/INFO] [BrandonsCore/]: Wait... NO! What?
-[08нояб.2026 19:52:48.910] [modloading-worker-0/INFO] [BrandonsCore/]: Stop That! That's not how this works!
-[08нояб.2026 19:52:48.910] [modloading-worker-0/WARN] [draconicevolution/]: Calculating explosion ETA
-[08нояб.2026 19:52:48.910] [modloading-worker-0/INFO] [BrandonsCore/]: Ahh... NO... NONONO! DONT DO THAT!!! STOP THIS NOW!
-[08нояб.2026 19:52:48.910] [modloading-worker-0/WARN] [draconicevolution/]: **Explosion Imminent!!!**
-[08нояб.2026 19:52:48.910] [modloading-worker-0/INFO] [BrandonsCore/]: Well...... fork...
-[08нояб.2026 19:52:48.929] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
-[08нояб.2026 19:52:48.944] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 11.34 ms
-[08нояб.2026 19:52:48.955] [modloading-worker-0/INFO] [MEGA Cells/]: Initialised items.
-[08нояб.2026 19:52:49.001] [modloading-worker-0/INFO] [MEGA Cells/]: Initialised blocks.
-[08нояб.2026 19:52:49.015] [modloading-worker-0/INFO] [MEGA Cells/]: Initialised block entities.
-[08нояб.2026 19:52:49.056] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
-[08нояб.2026 19:52:49.323] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
-[08нояб.2026 19:52:49.327] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
-[08нояб.2026 19:52:49.543] [modloading-worker-0/INFO] [com.the9grounds.aeadditions.LoggerKt/]: Integration for Mekanism has been loaded
-[08нояб.2026 19:52:49.543] [modloading-worker-0/INFO] [com.the9grounds.aeadditions.LoggerKt/]: Integration for AE2 Things has been loaded
-[08нояб.2026 19:52:51.242] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:51.252] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.125] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.354] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.356] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.358] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.433] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.509] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id ae2wtlib:cycle_terminal
-[08нояб.2026 19:52:52.510] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id ae2wtlib:pick_block
-[08нояб.2026 19:52:52.510] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id ae2wtlib:terminal_settings
-[08нояб.2026 19:52:52.591] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.603] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.604] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.605] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.606] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.607] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.619] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.700] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.701] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.701] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.702] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.703] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.705] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.707] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.719] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.926] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.944] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.982] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.985] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.989] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.990] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.991] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.991] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.992] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.992] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.994] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:52.998] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.000] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.001] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.003] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.005] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.007] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.008] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.010] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.011] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.011] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.021] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.022] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.023] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.024] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.024] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.025] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.026] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.027] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.028] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.029] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.030] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.031] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.032] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.036] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.037] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.039] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.042] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.044] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.045] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.046] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.046] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.047] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.055] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.066] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.067] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.071] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.073] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.120] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.123] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.125] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.127] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.129] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.133] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.136] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.138] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.140] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.145] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.147] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.149] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.150] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.156] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
-[08нояб.2026 19:52:53.285] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/n4471/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
-[08нояб.2026 19:52:53.285] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/n4471/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
-[08нояб.2026 19:52:53.548] [main/INFO] [com.wintercogs.ae2omnicells.datagen.DataGenerators/]: 数据生成启动
-[08нояб.2026 19:52:53.643] [main/INFO] [io.github.lounode.ae2cs.datagen.DataGenerators/]: 数据生成启动
-[08нояб.2026 19:52:53.685] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: industrialtech
-[08нояб.2026 19:52:53.715] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: industrialtech finished after 29 ms
-[08нояб.2026 19:52:53.715] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
-[08нояб.2026 19:52:53.719] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 3 ms
-[08нояб.2026 19:52:53.719] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: ru_ru
-[08нояб.2026 19:52:53.721] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: ru_ru finished after 2 ms
-[08нояб.2026 19:52:53.721] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
-[08нояб.2026 19:52:53.764] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 41 ms
-[08нояб.2026 19:52:53.764] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 79 ms
-[08нояб.2026 19:52:53.782] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 47, old count: 0, new count: 48, removed stale: 0, written: 47
-[08нояб.2026 19:52:53.783] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
-[08нояб.2026 19:52:53.785] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
-[08нояб.2026 19:52:53.785] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 1 ms
-[08нояб.2026 19:52:53.787] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 1, old count: 0, new count: 2, removed stale: 0, written: 1
-[08нояб.2026 19:52:53.788] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 0 ms
-[08нояб.2026 19:52:53.789] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 0, old count: 0, new count: 1, removed stale: 0, written: 0
-[08нояб.2026 19:52:53.789] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 0 ms
-[08нояб.2026 19:52:53.790] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 0, old count: 0, new count: 1, removed stale: 0, written: 0
+[20дек.2026 14:14:30.275] [modloading-worker-0/WARN] [Embeddium-MixinTaintDetector/]: Mod(s) [sodiumoptionsapi, oculus] are modifying Embeddium class me.jellysquid.mods.sodium.client.gui.SodiumOptionsGUI, which may cause instability.
+[20дек.2026 14:14:30.851] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered makeae2better config for auto-sync function
+[20дек.2026 14:14:30.960] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered configuration config for auto-sync function
+[20дек.2026 14:14:31.051] [modloading-worker-0/INFO] [org.mod.industrialtech_ae.integration.guidebook.IFPATGuide/]: Registered GuideME guide industrialtech_ae:book
+[20дек.2026 14:14:31.243] [modloading-worker-0/INFO] [com.jykito.appliedvoltex.AppliedVoltex/]: Applied Voltex initializing — AE2 addon loaded.
+[20дек.2026 14:14:31.463] [modloading-worker-0/INFO] [Configuration/FileWatching]: Registered extendedae_plus config for auto-sync function
+[20дек.2026 14:14:31.494] [modloading-worker-0/INFO] [IndustrialTech/]: Initialised block
+[20дек.2026 14:14:32.006] [modloading-worker-0/INFO] [lu.kolja.expandedae.Expandedae/]: Initialised blocks.
+[20дек.2026 14:14:32.627] [modloading-worker-0/INFO] [thedarkcolour.kotlinforforge.test.KotlinForForge/]: Kotlin For Forge Enabled!
+[20дек.2026 14:14:32.699] [modloading-worker-0/INFO] [lu.kolja.expandedae.Expandedae/]: Initialised items.
+[20дек.2026 14:14:33.087] [modloading-worker-0/INFO] [moakiee.Ae2Overclocked/]: AE2 Overclocked initialized.
+[20дек.2026 14:14:33.390] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager...
+[20дек.2026 14:14:33.408] [modloading-worker-0/INFO] [MEGA Cells/]: Initialised items.
+[20дек.2026 14:14:33.411] [modloading-worker-0/INFO] [BrandonsCore/]: Knock Knock...
+[20дек.2026 14:14:33.411] [modloading-worker-0/WARN] [draconicevolution/]: Reactor detonation initiated.
+[20дек.2026 14:14:33.412] [modloading-worker-0/INFO] [BrandonsCore/]: Wait... NO! What?
+[20дек.2026 14:14:33.412] [modloading-worker-0/INFO] [BrandonsCore/]: Stop That! That's not how this works!
+[20дек.2026 14:14:33.412] [modloading-worker-0/WARN] [draconicevolution/]: Calculating explosion ETA
+[20дек.2026 14:14:33.412] [modloading-worker-0/INFO] [BrandonsCore/]: Ahh... NO... NONONO! DONT DO THAT!!! STOP THIS NOW!
+[20дек.2026 14:14:33.412] [modloading-worker-0/WARN] [draconicevolution/]: **Explosion Imminent!!!**
+[20дек.2026 14:14:33.412] [modloading-worker-0/INFO] [BrandonsCore/]: Well...... fork...
+[20дек.2026 14:14:33.433] [modloading-worker-0/INFO] [mezz.jei.library.load.PluginCaller/]: Sending ConfigManager took 35.72 ms
+[20дек.2026 14:14:33.509] [modloading-worker-0/INFO] [MEGA Cells/]: Initialised blocks.
+[20дек.2026 14:14:33.555] [modloading-worker-0/INFO] [MEGA Cells/]: Initialised block entities.
+[20дек.2026 14:14:33.629] [modloading-worker-0/INFO] [com.the9grounds.aeadditions.LoggerKt/]: Integration for Mekanism has been loaded
+[20дек.2026 14:14:33.629] [modloading-worker-0/INFO] [com.the9grounds.aeadditions.LoggerKt/]: Integration for AE2 Things has been loaded
+[20дек.2026 14:14:33.997] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering S2C receiver with id architectury:sync_ids
+[20дек.2026 14:14:34.003] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[20дек.2026 14:14:37.501] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:37.515] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:38.902] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:39.598] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:39.602] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:39.618] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.046] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.352] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id ae2wtlib:cycle_terminal
+[20дек.2026 14:14:40.354] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id ae2wtlib:pick_block
+[20дек.2026 14:14:40.355] [main/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id ae2wtlib:terminal_settings
+[20дек.2026 14:14:40.655] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.684] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.687] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.689] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.692] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.696] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:40.734] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.040] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.043] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.046] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.055] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.058] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.061] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.065] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.109] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:41.958] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.030] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.147] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.156] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.159] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.162] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.167] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.171] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.175] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.181] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.186] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.199] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.202] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.204] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.206] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.209] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.212] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.215] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.219] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.221] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.224] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.240] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.243] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.246] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.249] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.252] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.255] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.259] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.262] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.265] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.268] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.271] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.273] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.275] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.277] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.279] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.281] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.284] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.286] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.290] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.293] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.295] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.298] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.314] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.339] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.342] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.349] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.354] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.564] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.582] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.586] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.591] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.596] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.631] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.638] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.641] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.648] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.671] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.678] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.683] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.686] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:42.696] [main/INFO] [uk.co.hexeption.aeinfinitybooster.AEInfinityBooster/]: Creating Creative Mode Tab
+[20дек.2026 14:14:43.089] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/n4471/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[20дек.2026 14:14:43.090] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/n4471/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1/forge-1.20.1-47.4.20_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[20дек.2026 14:14:43.695] [main/INFO] [com.wintercogs.ae2omnicells.datagen.DataGenerators/]: 数据生成启动
+[20дек.2026 14:14:44.013] [main/INFO] [io.github.lounode.ae2cs.datagen.DataGenerators/]: 数据生成启动
+[20дек.2026 14:14:44.146] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 1 ms
+[20дек.2026 14:14:44.152] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 0, old count: 0, new count: 1, removed stale: 0, written: 0
+[20дек.2026 14:14:44.176] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: industrialtech
+[20дек.2026 14:14:44.234] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: industrialtech finished after 58 ms
+[20дек.2026 14:14:44.235] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[20дек.2026 14:14:44.239] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 3 ms
+[20дек.2026 14:14:44.239] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: ru_ru
+[20дек.2026 14:14:44.243] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: ru_ru finished after 3 ms
+[20дек.2026 14:14:44.243] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[20дек.2026 14:14:44.331] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 87 ms
+[20дек.2026 14:14:44.332] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 157 ms
+[20дек.2026 14:14:44.360] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 47, old count: 47, new count: 48, removed stale: 0, written: 0
+[20дек.2026 14:14:44.362] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[20дек.2026 14:14:44.364] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 1 ms
+[20дек.2026 14:14:44.365] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 2 ms
+[20дек.2026 14:14:44.370] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 1, old count: 1, new count: 2, removed stale: 0, written: 0
+[20дек.2026 14:14:44.443] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Block States: industrialtech_ore
+[20дек.2026 14:14:44.480] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока americium_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.484] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока arsenic_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.487] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока barium_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.489] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока bismuth_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.491] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока brass_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.499] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока electrum_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.596] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока thorium_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.601] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока uranium_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.616] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока vanadium_block, ставлю minecraft:block/iron_block
+[20дек.2026 14:14:44.627] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_coal_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.660] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_redstone_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.662] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_lapis_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.665] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_diamond_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.666] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_emerald_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.688] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_americium_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.715] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_brass_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.718] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_bronze_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.725] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_electrum_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.734] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_invar_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:44.760] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreBlockStateProvider/]: [ores datagen] Нет текстуры для блока raw_thorium_block, ставлю minecraft:block/raw_iron_block
+[20дек.2026 14:14:45.173] [main/INFO] [net.minecraft.data.DataGenerator/]: Block States: industrialtech_ore finished after 729 ms
+[20дек.2026 14:14:45.174] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Item Models: industrialtech_ore
+[20дек.2026 14:14:45.191] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета brass_ingot, ставлю minecraft:item/iron_ingot
+[20дек.2026 14:14:45.193] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета bronze_ingot, ставлю minecraft:item/iron_ingot
+[20дек.2026 14:14:45.200] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета electrum_ingot, ставлю minecraft:item/iron_ingot
+[20дек.2026 14:14:45.275] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета raw_brass, ставлю minecraft:item/raw_iron
+[20дек.2026 14:14:45.277] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета raw_bronze, ставлю minecraft:item/raw_iron
+[20дек.2026 14:14:45.286] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета raw_electrum, ставлю minecraft:item/raw_iron
+[20дек.2026 14:14:45.300] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета raw_invar, ставлю minecraft:item/raw_iron
+[20дек.2026 14:14:45.337] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета raw_wolfram, ставлю minecraft:item/raw_iron
+[20дек.2026 14:14:45.369] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета brass_dust, ставлю minecraft:item/gunpowder
+[20дек.2026 14:14:45.384] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета electrum_dust, ставлю minecraft:item/gunpowder
+[20дек.2026 14:14:45.442] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета brass_plate, ставлю minecraft:item/paper
+[20дек.2026 14:14:45.454] [main/WARN] [IndustrialTech: Ore/]: [ores datagen] Нет текстуры для предмета electrum_plate, ставлю minecraft:item/paper
+[20дек.2026 14:14:45.711] [main/INFO] [net.minecraft.data.DataGenerator/]: Item Models: industrialtech_ore finished after 537 ms
+[20дек.2026 14:14:45.712] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Ore models: industrialtech_ore
+[20дек.2026 14:14:45.716] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] coal_ore: нет ores/coal_ore.png
+[20дек.2026 14:14:45.732] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] brass_ore: нет ores/brass_ore.png
+[20дек.2026 14:14:45.737] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] bronze_ore: нет ores/bronze_ore.png
+[20дек.2026 14:14:45.739] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] electrum_ore: нет ores/electrum_ore.png
+[20дек.2026 14:14:45.744] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] invar_ore: нет ores/invar_ore.png
+[20дек.2026 14:14:45.766] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] deepslate_coal_ore: нет ни ores/, ни overlays/coal_ore.png
+[20дек.2026 14:14:45.778] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] deepslate_brass_ore: нет ни ores/, ни overlays/brass_ore.png
+[20дек.2026 14:14:45.779] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] deepslate_bronze_ore: нет ни ores/, ни overlays/bronze_ore.png
+[20дек.2026 14:14:45.781] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] deepslate_electrum_ore: нет ни ores/, ни overlays/electrum_ore.png
+[20дек.2026 14:14:45.784] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] deepslate_invar_ore: нет ни ores/, ни overlays/invar_ore.png
+[20дек.2026 14:14:45.801] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] nether_coal_ore: нет ни ores/, ни overlays/coal_ore.png
+[20дек.2026 14:14:45.805] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] nether_quartz_ore: нет ни ores/, ни overlays/quartz_ore.png
+[20дек.2026 14:14:45.809] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] nether_brass_ore: нет ни ores/, ни overlays/brass_ore.png
+[20дек.2026 14:14:45.810] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] nether_bronze_ore: нет ни ores/, ни overlays/bronze_ore.png
+[20дек.2026 14:14:45.812] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] nether_electrum_ore: нет ни ores/, ни overlays/electrum_ore.png
+[20дек.2026 14:14:45.814] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] nether_invar_ore: нет ни ores/, ни overlays/invar_ore.png
+[20дек.2026 14:14:45.835] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] end_coal_ore: нет ни ores/, ни overlays/coal_ore.png
+[20дек.2026 14:14:45.841] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] end_brass_ore: нет ни ores/, ни overlays/brass_ore.png
+[20дек.2026 14:14:45.842] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] end_bronze_ore: нет ни ores/, ни overlays/bronze_ore.png
+[20дек.2026 14:14:45.844] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] end_electrum_ore: нет ни ores/, ни overlays/electrum_ore.png
+[20дек.2026 14:14:45.847] [main/WARN] [org.mod.industrialtech_ore.providers.models.OreModelProvider/]: [ores datagen] end_invar_ore: нет ни ores/, ни overlays/invar_ore.png
+[20дек.2026 14:14:45.881] [main/INFO] [net.minecraft.data.DataGenerator/]: Ore models: industrialtech_ore finished after 169 ms
+[20дек.2026 14:14:45.881] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: en_us
+[20дек.2026 14:14:45.905] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: en_us finished after 23 ms
+[20дек.2026 14:14:45.906] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Languages: ru_ru
+[20дек.2026 14:14:45.939] [main/INFO] [net.minecraft.data.DataGenerator/]: Languages: ru_ru finished after 32 ms
+[20дек.2026 14:14:45.940] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Loot Tables
+[20дек.2026 14:14:46.223] [main/INFO] [net.minecraft.data.DataGenerator/]: Loot Tables finished after 283 ms
+[20дек.2026 14:14:46.223] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Recipes
+[20дек.2026 14:14:46.542] [main/INFO] [net.minecraft.data.DataGenerator/]: Recipes finished after 318 ms
+[20дек.2026 14:14:46.542] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:worldgen/placed_feature mod id industrialtech_ore
+[20дек.2026 14:14:46.579] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:worldgen/placed_feature mod id industrialtech_ore finished after 36 ms
+[20дек.2026 14:14:46.579] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:block mod id industrialtech_ore
+[20дек.2026 14:14:46.635] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:block mod id industrialtech_ore finished after 56 ms
+[20дек.2026 14:14:46.635] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Tags for minecraft:item mod id industrialtech_ore
+[20дек.2026 14:14:46.683] [main/INFO] [net.minecraft.data.DataGenerator/]: Tags for minecraft:item mod id industrialtech_ore finished after 47 ms
+[20дек.2026 14:14:46.683] [main/INFO] [net.minecraft.data.DataGenerator/]: Starting provider: Registries
+[20дек.2026 14:14:46.895] [main/INFO] [net.minecraft.data.DataGenerator/]: Registries finished after 210 ms
+[20дек.2026 14:14:46.896] [main/INFO] [net.minecraft.data.DataGenerator/]: All providers took: 2451 ms
+[20дек.2026 14:14:47.628] [main/INFO] [net.minecraft.data.HashCache/]: Caching: total files: 3718, old count: 3718, new count: 3719, removed stale: 0, written: 60

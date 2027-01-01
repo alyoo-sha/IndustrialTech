@@ -12,25 +12,34 @@ import net.minecraftforge.fluids.FluidActionResult;
 import net.minecraftforge.fluids.FluidUtil;
 import net.minecraftforge.items.ItemHandlerHelper;
 import net.minecraftforge.network.NetworkEvent;
+import org.mod.nova_core.nlib.network.message.Message;
 
 import java.util.function.Supplier;
 
-public class FluidInteractPacket {
+public class FluidInteractPacket extends Message<FluidInteractPacket> {
     private final BlockPos pos;
+
+    // Конструктор-прототип (нужен для регистрации)
+    public FluidInteractPacket() {
+        this(BlockPos.ZERO);
+    }
 
     public FluidInteractPacket(BlockPos pos) {
         this.pos = pos;
     }
 
-    public static void encode(FluidInteractPacket msg, FriendlyByteBuf buf) {
+    @Override
+    public void write(FluidInteractPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
     }
 
-    public static FluidInteractPacket decode(FriendlyByteBuf buf) {
+    @Override
+    public FluidInteractPacket read(FriendlyByteBuf buf) {
         return new FluidInteractPacket(buf.readBlockPos());
     }
 
-    public static void handle(FluidInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
+    @Override
+    public void onMessage(FluidInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
         (ctx.get()).enqueueWork(() -> {
             ServerPlayer player = (ctx.get()).getSender();
             if (player != null) {

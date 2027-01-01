@@ -8,6 +8,8 @@ import org.mod.nova_core.ui.api.Panel;
 import org.mod.nova_core.ui.api.TextWidget;
 import org.mod.nova_core.ui.graphics.UiText;
 import org.mod.nova_core.ui.minecraft.container.NovaMachineScreen;
+// добавить в MachineScreen.java, InfiniteEnergyScreen.java, MatterGeneratorScreen.java
+import org.mod.nova_core.ui.api.EnergyBar;
 
 public abstract class MachineScreen<M extends MachineMenu> extends NovaMachineScreen<M> {
     private static final int DIM_TEXT = 0xFFB8C4DC;

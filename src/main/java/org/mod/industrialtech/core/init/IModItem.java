@@ -38,6 +38,25 @@ public final class IModItem {
     public static final RegistryObject<Item> INFINITE_SCRAP_TEMPLATE =
             item(MatterTier.TEMPLATE_ID, IRarity.CUSTOM_MYTHIC.rarity, p -> p.stacksTo(1));
 
+    public static final RegistryObject<Item>  ACCELERATOR_TIER_1 =
+            item("accelerator_tier_1"); //accelerator tier ускоритель 1го уровня
+    public static final RegistryObject<Item>  ACCELERATOR_TIER_2 =
+            item("accelerator_tier_2", IRarity.CUSTOM_UNCOMMON.rarity);
+    public static final RegistryObject<Item>  ACCELERATOR_TIER_3 =
+            item("accelerator_tier_3", IRarity.CUSTOM_RARE.rarity);
+    public static final RegistryObject<Item>  ACCELERATOR_TIER_4 =
+            item("accelerator_tier_4", IRarity.CUSTOM_EPIC.rarity);
+    public static final RegistryObject<Item>  ACCELERATOR_TIER_5 =
+            item("accelerator_tier_5", IRarity.CUSTOM_LEGENDARY.rarity);
+
+    public static final RegistryObject<Item>  TRANSFORMER_TIER_1 =
+            item("transformer_tier_1"); //трансформатор 1го уровня
+    public static final RegistryObject<Item>  TRANSFORMER_TIER_2=
+            item("transformer_tier_2", IRarity.CUSTOM_UNCOMMON.rarity);
+
+    public static final RegistryObject<Item>  INFINITE_ENERGY_TEMPLATE =
+            item("infinite_energy_template", IRarity.CUSTOM_MYTHIC.rarity, p -> p.stacksTo(1));
+
 
 
 

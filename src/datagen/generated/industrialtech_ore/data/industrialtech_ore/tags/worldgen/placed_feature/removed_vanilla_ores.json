@@ -1,0 +1,96 @@
+{
+  "values": [
+    {
+      "id": "minecraft:ore_coal_upper",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_coal_lower",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_iron_upper",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_iron_middle",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_iron_small",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_gold_extra",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_gold",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_gold_lower",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_redstone",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_redstone_lower",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_diamond",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_diamond_medium",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_diamond_large",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_diamond_buried",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_lapis",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_lapis_buried",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_emerald",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_copper",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_copper_large",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_gold_nether",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_quartz_nether",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_gold_deltas",
+      "required": false
+    },
+    {
+      "id": "minecraft:ore_quartz_deltas",
+      "required": false
+    }
+  ]
+}

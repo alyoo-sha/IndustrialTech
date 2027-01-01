@@ -10,28 +10,37 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraftforge.network.NetworkEvent;
+import org.mod.nova_core.nlib.network.message.Message;
 
 import java.util.function.Supplier;
 
-public class ItemInteractPacket {
+public class ItemInteractPacket extends Message<ItemInteractPacket> {
     private final BlockPos pos;
     private final boolean rightClick;
+
+    // Конструктор-прототип (нужен для регистрации)
+    public ItemInteractPacket() {
+        this(BlockPos.ZERO, false);
+    }
 
     public ItemInteractPacket(BlockPos pos, boolean rightClick) {
         this.pos = pos;
         this.rightClick = rightClick;
     }
 
-    public static void encode(ItemInteractPacket msg, FriendlyByteBuf buf) {
+    @Override
+    public void write(ItemInteractPacket msg, FriendlyByteBuf buf) {
         buf.writeBlockPos(msg.pos);
         buf.writeBoolean(msg.rightClick);
     }
 
-    public static ItemInteractPacket decode(FriendlyByteBuf buf) {
+    @Override
+    public ItemInteractPacket read(FriendlyByteBuf buf) {
         return new ItemInteractPacket(buf.readBlockPos(), buf.readBoolean());
     }
 
-    public static void handle(ItemInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
+    @Override
+    public void onMessage(ItemInteractPacket msg, Supplier<NetworkEvent.Context> ctx) {
         (ctx.get()).enqueueWork(() -> {
             ServerPlayer player = (ctx.get()).getSender();
             if (player != null) {

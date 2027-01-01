@@ -1,0 +1,6 @@
+{
+  "type": "forge:remove_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "#industrialtech_ore:removed_vanilla_ores",
+  "steps": "underground_ores"
+}

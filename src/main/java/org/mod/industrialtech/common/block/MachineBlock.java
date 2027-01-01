@@ -10,7 +10,10 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Mirror;
+import net.minecraft.world.level.block.Rotation;
+import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -23,15 +26,17 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.storage.loot.LootParams;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraftforge.network.NetworkHooks;
+import org.jetbrains.annotations.Nullable;
 import org.mod.industrialtech.common.entity.MachineBE;
 import org.mod.industrialtech.common.matter.MatterTier;
+import org.mod.nova_core.nlib.block.BaseTileEntityBlock;
 
 import java.util.List;
 import java.util.function.BiFunction;
 import java.util.function.Supplier;
 
 /** Один класс блока для 10 генераторов (tier != null) и для утилизатора (tier == null). */
-public class MachineBlock extends BaseEntityBlock {
+public class MachineBlock extends BaseTileEntityBlock {
     public final MatterTier tier;
     private final BiFunction<BlockPos, BlockState, BlockEntity> factory;
     private final Supplier<? extends BlockEntityType<?>> type;
@@ -42,15 +47,12 @@ public class MachineBlock extends BaseEntityBlock {
     public MachineBlock(MatterTier tier,
                         BiFunction<BlockPos, BlockState, BlockEntity> factory,
                         Supplier<? extends BlockEntityType<?>> type) {
-        super(Properties.of().mapColor(MapColor.METAL).strength(5.0F, 6.0F).sound(SoundType.METAL));
+        super(p -> p.mapColor(MapColor.METAL).strength(5.0F, 6.0F).sound(SoundType.METAL));
         this.tier = tier;
         this.factory = factory;
         this.type = type;
-
-        // в конструкторе:
         registerDefaultState(stateDefinition.any().setValue(FACING, Direction.NORTH).setValue(LIT, false));
     }
-
 
     @Override
     protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
@@ -73,18 +75,14 @@ public class MachineBlock extends BaseEntityBlock {
     }
 
     @Override
-    public RenderShape getRenderShape(BlockState state) {
-        return RenderShape.MODEL;
-    }
-
-    @Override
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
         return factory.apply(pos, state);
     }
 
+    @Nullable
     @Override
-    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> given) {
-        if (level.isClientSide || given != type.get()) return null;
+    protected <T extends BlockEntity> BlockEntityTicker<T> getServerTicker(Level level, BlockState state, BlockEntityType<T> given) {
+        if (given != type.get()) return null;
         return (lvl, pos, st, be) -> ((MachineBE) be).serverTick();
     }
 

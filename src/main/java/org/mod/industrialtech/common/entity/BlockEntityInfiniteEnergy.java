@@ -17,9 +17,9 @@ import net.minecraftforge.energy.IEnergyStorage;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 import org.mod.industrialtech.common.container.InfiniteEnergyMenu;
-import org.mod.industrialtech.common.matter.LongEnergy;
 import org.mod.industrialtech.core.init.IModBlockEntity;
-import org.mod.industrialtech.core.init.MatterRegistry;
+import org.mod.nova_core.nlib.NLibCapabilities;
+import org.mod.nova_core.nlib.energy.ILongEnergyHandler;
 
 /**
  * Бесконечный источник:
@@ -84,7 +84,7 @@ public class BlockEntityInfiniteEnergy extends BlockEntity implements MenuProvid
             Direction side = dir.getOpposite();
 
             // 1) Long-энергия (Генераторы Материи): заливаем сколько влезет, не ограничиваясь int
-            LazyOptional<LongEnergy.Handler> big = neighbor.getCapability(LongEnergy.CAP, side);
+            LazyOptional<ILongEnergyHandler> big = neighbor.getCapability(NLibCapabilities.LONG_ENERGY, side);
             if (big.isPresent()) {
                 big.ifPresent(handler -> {
                     if (handler != null) {

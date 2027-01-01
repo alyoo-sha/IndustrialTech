@@ -9,6 +9,8 @@ import org.mod.industrialtech.common.entity.MatterGeneratorBlockEntity;
 import org.mod.industrialtech.common.recipe.MatterRecipe;
 import org.mod.nova_core.ui.graphics.UiText;
 import org.mod.nova_core.ui.minecraft.NovaTexts;
+// добавить в MachineScreen.java, InfiniteEnergyScreen.java, MatterGeneratorScreen.java
+import org.mod.nova_core.ui.api.EnergyBar;
 
 public class MatterGeneratorScreen extends MachineScreen<MatterGeneratorMenu> {
 

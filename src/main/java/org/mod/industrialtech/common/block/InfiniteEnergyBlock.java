@@ -21,7 +21,6 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraftforge.network.NetworkHooks;
 import org.mod.industrialtech.common.entity.BlockEntityInfiniteEnergy;
 import org.mod.industrialtech.core.init.IModBlockEntity;
-import org.mod.industrialtech.core.init.MatterRegistry;
 
 import java.util.List;
 

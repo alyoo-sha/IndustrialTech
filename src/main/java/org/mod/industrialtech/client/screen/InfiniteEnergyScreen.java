@@ -7,6 +7,8 @@ import org.mod.nova_core.ui.api.Panel;
 import org.mod.nova_core.ui.api.TextWidget;
 import org.mod.nova_core.ui.minecraft.NovaTexts;
 import org.mod.nova_core.ui.minecraft.container.NovaMachineScreen;
+// добавить в MachineScreen.java, InfiniteEnergyScreen.java, MatterGeneratorScreen.java
+import org.mod.nova_core.ui.api.EnergyBar;
 
 /** Окно блока бесконечной энергии: описание и всегда полная красная полоса. */
 public class InfiniteEnergyScreen extends NovaMachineScreen<InfiniteEnergyMenu> {

@@ -1,7 +1,5 @@
 package org.mod.industrialtech_crafting.common.block;
 
-import com.blakebr0.cucumber.block.BaseBlock;
-import com.blakebr0.cucumber.util.VoxelShapeBuilder;
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
@@ -14,6 +12,8 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.api.distmarker.OnlyIn;
 import org.jetbrains.annotations.Nullable;
+import org.mod.nova_core.nlib.block.BaseBlock;
+import org.mod.nova_core.nlib.util.VoxelShapeBuilder;
 
 import java.util.List;
 

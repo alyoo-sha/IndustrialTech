@@ -4,3 +4,6 @@
 [submodule "modules/Nova-Core"]
 	path = modules/Nova-Core
 	url = https://github.com/alyoo-sha/Nova-Core
+[submodule "modules/Nova_Shaders"]
+	path = modules/Nova_Shaders
+	url = https://github.com/alyoo-sha/Nova_Shaders

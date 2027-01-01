@@ -5,13 +5,11 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.inventory.SimpleContainerData;
-import net.minecraftforge.items.IItemHandler;
-import net.minecraftforge.items.ItemStackHandler;
 import org.mod.industrialtech.common.block.MachineBlock;
 import org.mod.industrialtech.common.entity.MatterGeneratorBlockEntity;
 import org.mod.industrialtech.common.matter.MatterTier;
 import org.mod.industrialtech.core.init.IModMenu;
-import org.mod.industrialtech.core.init.MatterRegistry;
+import org.mod.nova_core.nlib.inventory.BaseItemStackHandler;
 
 /** Одно меню для всех 10 генераторов. */
 public class MatterGeneratorMenu extends MachineMenu {
@@ -19,7 +17,7 @@ public class MatterGeneratorMenu extends MachineMenu {
 
     /** Клиент: данные приходят пакетами, слоты синхронизирует ванильный механизм. */
     public MatterGeneratorMenu(int id, Inventory inv, FriendlyByteBuf buf) {
-        this(id, inv, buf.readBlockPos(), new ItemStackHandler(2), new SimpleContainerData(4));
+        this(id, inv, buf.readBlockPos(), BaseItemStackHandler.create(2), new SimpleContainerData(4));
     }
 
     /** Сервер. */
@@ -27,7 +25,7 @@ public class MatterGeneratorMenu extends MachineMenu {
         this(id, inv, be.getBlockPos(), be.items(), be.data);
     }
 
-    private MatterGeneratorMenu(int id, Inventory inv, BlockPos pos, IItemHandler handler, ContainerData data) {
+    private MatterGeneratorMenu(int id, Inventory inv, BlockPos pos, BaseItemStackHandler handler, ContainerData data) {
         super(IModMenu.GENERATOR_MENU.get(), id, inv, pos, handler, data);
         MatterTier resolved = MatterTier.BASIC;
         if (inv.player.level().getBlockState(pos).getBlock() instanceof MachineBlock b && b.tier != null) {

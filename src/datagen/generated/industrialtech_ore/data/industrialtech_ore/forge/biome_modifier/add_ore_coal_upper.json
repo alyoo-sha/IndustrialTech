@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "industrialtech_ore:ore_coal_upper",
+  "step": "underground_ores"
+}

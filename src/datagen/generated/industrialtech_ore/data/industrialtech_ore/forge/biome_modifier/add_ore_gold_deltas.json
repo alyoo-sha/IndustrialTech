@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:basalt_deltas",
+  "features": "industrialtech_ore:ore_gold_deltas",
+  "step": "underground_ores"
+}

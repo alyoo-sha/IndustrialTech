@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "industrialtech_ore:nether_mikhail_ore"
+  },
+  "result": "industrialtech_ore:mikhail_ingot"
+}

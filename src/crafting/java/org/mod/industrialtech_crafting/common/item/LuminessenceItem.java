@@ -1,6 +1,6 @@
 package org.mod.industrialtech_crafting.common.item;
 
-import com.blakebr0.cucumber.item.BaseItem;
+import org.mod.nova_core.nlib.item.BaseItem;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;

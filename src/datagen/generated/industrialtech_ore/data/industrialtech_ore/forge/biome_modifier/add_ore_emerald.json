@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_mountain",
+  "features": "industrialtech_ore:ore_emerald",
+  "step": "underground_ores"
+}

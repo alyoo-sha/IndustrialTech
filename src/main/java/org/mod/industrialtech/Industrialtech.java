@@ -14,6 +14,8 @@ import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+import org.jetbrains.annotations.Contract;
+import org.jetbrains.annotations.NotNull;
 import org.mod.industrialtech.client.render.IBlurConfig;
 import org.mod.industrialtech.core.init.*;
 import org.slf4j.Logger;
@@ -35,7 +37,6 @@ public class Industrialtech {
         IModMenu.init();
         IModTab.init();
         IModRecipe.init();
-        MatterRegistry.register();
 
         modEventBus.addListener(this::commonSetup);
         MinecraftForge.EVENT_BUS.register(this);
@@ -48,8 +49,19 @@ public class Industrialtech {
             IBlurConfig.registerConfig();});
     }
 
-    public static ResourceLocation makeId(String path) {
+
+
+    public static ResourceLocation parse(String path) {
+        return ResourceLocation.parse(path);
+    }
+
+    @Contract("_ -> new")
+    public static @NotNull ResourceLocation makeId(String path) {
         return ResourceLocation.fromNamespaceAndPath(MOD_ID, path);
+    }
+
+    public static ResourceLocation makeId(String namespace, String path) {
+        return ResourceLocation.fromNamespaceAndPath(namespace, path);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {

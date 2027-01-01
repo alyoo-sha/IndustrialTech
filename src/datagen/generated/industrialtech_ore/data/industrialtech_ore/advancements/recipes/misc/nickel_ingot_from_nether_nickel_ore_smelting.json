@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nether_nickel_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:nether_nickel_ore"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:nickel_ingot_from_nether_nickel_ore_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_nether_nickel_ore",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:nickel_ingot_from_nether_nickel_ore_smelting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

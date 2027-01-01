@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:zirconium_ingot_from_zirconium_ore_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_zirconium_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:zirconium_ore"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_zirconium_ore",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:zirconium_ingot_from_zirconium_ore_blasting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

@@ -9,18 +9,19 @@ import net.minecraftforge.items.IItemHandler;
 import net.minecraftforge.items.ItemStackHandler;
 import org.mod.industrialtech.common.entity.RecyclerBlockEntity;
 import org.mod.industrialtech.core.init.IModMenu;
+import org.mod.nova_core.nlib.inventory.BaseItemStackHandler;
 
 public class RecyclerMenu extends MachineMenu {
 
     public RecyclerMenu(int id, Inventory inv, FriendlyByteBuf buf) {
-        this(id, inv, buf.readBlockPos(), new ItemStackHandler(2), new SimpleContainerData(3));
+        this(id, inv, buf.readBlockPos(), BaseItemStackHandler.create(2), new SimpleContainerData(3));
     }
 
     public RecyclerMenu(int id, Inventory inv, RecyclerBlockEntity be) {
         this(id, inv, be.getBlockPos(), be.items(), be.data);
     }
 
-    private RecyclerMenu(int id, Inventory inv, BlockPos pos, IItemHandler handler, ContainerData data) {
+    private RecyclerMenu(int id, Inventory inv, BlockPos pos, BaseItemStackHandler handler, ContainerData data) {
         super(IModMenu.RECYCLER_MENU.get(), id, inv, pos, handler, data);
     }
 

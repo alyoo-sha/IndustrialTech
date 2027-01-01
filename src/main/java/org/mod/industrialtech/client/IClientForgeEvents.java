@@ -24,7 +24,7 @@ import java.util.List;
 @Mod.EventBusSubscriber(value = Dist.CLIENT, modid = Industrialtech.MOD_ID)
 public class IClientForgeEvents {
     /** uses `minecraft` as namespace because optifine breaks the shader loading */
-    private static final ResourceLocation fade_in_blur = new ResourceLocation("shaders/post/fade_in_blur.json");
+    private static final ResourceLocation fade_in_blur = Industrialtech.parse("shaders/post/fade_in_blur.json");
     private static float prevProgress = -1;
     private static long start;
     private static Field _listShaders;
@@ -146,9 +146,9 @@ public class IClientForgeEvents {
                         try {
                             if (lastShader.contains(":")) {
                                 String[] parts = lastShader.split(":", 2);
-                                er.loadEffect(new ResourceLocation(parts[0], parts[1]));
+                                er.loadEffect(Industrialtech.makeId(parts[0], parts[1]));
                             } else {
-                                er.loadEffect(new ResourceLocation(lastShader));
+                                er.loadEffect(Industrialtech.makeId(lastShader));
                             }
                         } catch (Exception ignored) {
                             er.shutdownEffect();

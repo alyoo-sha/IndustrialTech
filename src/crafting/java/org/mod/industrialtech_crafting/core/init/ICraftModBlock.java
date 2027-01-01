@@ -1,7 +1,7 @@
 package org.mod.industrialtech_crafting.core.init;
 
-import com.blakebr0.cucumber.block.BaseBlock;
-import com.blakebr0.cucumber.item.BaseBlockItem;
+import org.mod.nova_core.nlib.block.BaseBlock;
+import org.mod.nova_core.nlib.item.BaseBlockItem;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;

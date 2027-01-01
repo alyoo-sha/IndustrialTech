@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_end_iron_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:end_iron_ore"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:iron_ingot_from_end_iron_ore_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_end_iron_ore",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:iron_ingot_from_end_iron_ore_blasting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

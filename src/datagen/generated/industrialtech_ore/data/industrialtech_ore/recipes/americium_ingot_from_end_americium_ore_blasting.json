@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "industrialtech_ore:end_americium_ore"
+  },
+  "result": "industrialtech_ore:americium_ingot"
+}

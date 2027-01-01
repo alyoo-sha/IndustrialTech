@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_osmium": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:raw_osmium"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:osmium_ingot_from_raw_osmium_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_raw_osmium",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:osmium_ingot_from_raw_osmium_smelting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

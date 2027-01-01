@@ -7,11 +7,11 @@ import net.minecraft.world.inventory.ContainerData;
 import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.Vec3;
-import net.minecraftforge.items.IItemHandler;
-import net.minecraftforge.items.SlotItemHandler;
 import org.jetbrains.annotations.NotNull;
 import org.mod.nova_core.menu.MachineLayout;
 import org.mod.nova_core.menu.NovaMachineMenu;
+import org.mod.nova_core.nlib.inventory.BaseItemStackHandler;
+import org.mod.nova_core.nlib.inventory.BaseItemStackHandlerSlot;
 
 /** Общая база меню машин: слот 0 - вход, слот 1 - выход (только забирать). */
 public abstract class MachineMenu extends NovaMachineMenu {
@@ -24,13 +24,13 @@ public abstract class MachineMenu extends NovaMachineMenu {
     protected final ContainerData data;
 
     protected MachineMenu(MenuType<?> type, int id, Inventory inv, BlockPos pos,
-                          IItemHandler handler, ContainerData data) {
+                          BaseItemStackHandler handler, ContainerData data) {
         super(type, id, LAYOUT);
         this.pos = pos;
         this.data = data;
 
-        addSlot(new SlotItemHandler(handler, 0, LAYOUT.machineX(INPUT_X), LAYOUT.machineY(SLOT_Y)));
-        addOutputSlot(new SlotItemHandler(handler, 1, LAYOUT.machineX(OUTPUT_X), LAYOUT.machineY(SLOT_Y)) {
+        addSlot(new BaseItemStackHandlerSlot(handler, 0, LAYOUT.machineX(INPUT_X), LAYOUT.machineY(SLOT_Y)));
+        addOutputSlot(new BaseItemStackHandlerSlot(handler, 1, LAYOUT.machineX(OUTPUT_X), LAYOUT.machineY(SLOT_Y)) {
             @Override
             public boolean mayPlace(@NotNull ItemStack stack) {
                 return false;

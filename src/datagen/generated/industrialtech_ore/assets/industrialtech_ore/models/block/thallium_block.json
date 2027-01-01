@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "industrialtech_ore:block/storage_blocks/thallium_block"
+  }
+}

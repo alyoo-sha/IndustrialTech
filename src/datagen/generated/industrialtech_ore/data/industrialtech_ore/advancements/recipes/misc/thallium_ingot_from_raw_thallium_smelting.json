@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_thallium": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:raw_thallium"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:thallium_ingot_from_raw_thallium_smelting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_raw_thallium",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:thallium_ingot_from_raw_thallium_smelting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

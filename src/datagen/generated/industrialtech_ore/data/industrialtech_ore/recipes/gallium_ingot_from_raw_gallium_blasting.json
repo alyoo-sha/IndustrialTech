@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": {
+    "item": "industrialtech_ore:raw_gallium"
+  },
+  "result": "industrialtech_ore:gallium_ingot"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "industrialtech_ore:nether_magnesium_ore"
+  },
+  "result": "industrialtech_ore:magnesium_ingot"
+}

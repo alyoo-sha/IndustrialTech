@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_raw_gadolinium": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:raw_gadolinium"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:gadolinium_ingot_from_raw_gadolinium_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_raw_gadolinium",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:gadolinium_ingot_from_raw_gadolinium_blasting"
+    ]
+  },
+  "sends_telemetry_event": false
+}

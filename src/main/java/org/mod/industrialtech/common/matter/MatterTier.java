@@ -32,7 +32,7 @@ public enum  MatterTier {
     }
 
     private static Item item(String id) {
-        return ForgeRegistries.ITEMS.getValue(new ResourceLocation(Industrialtech.MOD_ID, id));
+        return ForgeRegistries.ITEMS.getValue(Industrialtech.makeId(id));
     }
 
     public Item output() {

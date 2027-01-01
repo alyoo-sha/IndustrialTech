@@ -19,8 +19,10 @@ import net.minecraft.world.inventory.Slot;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import org.mod.nova_core.menu.MachineLayout;
+import org.mod.nova_core.menu.NovaMachineMenu;
 
-public class BulkFluidTankMenu extends AbstractContainerMenu {
+public class BulkFluidTankMenu extends NovaMachineMenu {
     private final BulkFluidTankBlockEntity blockEntity;
     private final Level level;
     private final BlockPos pos;
@@ -32,14 +34,16 @@ public class BulkFluidTankMenu extends AbstractContainerMenu {
     public BulkFluidTankMenu(int containerId, Inventory inv, FriendlyByteBuf extraData) {
         this(containerId, inv, getBlockEntity(inv, extraData));
     }
+    // Рабочая область без слотов машины: инвентарь игрока Nova добавляет сам
+    // A work area without machine slots: Nova adds the player inventory itself
+    public static final MachineLayout LAYOUT = new MachineLayout(176, 92);
 
     public BulkFluidTankMenu(int containerId, Inventory inv, BulkFluidTankBlockEntity blockEntity) {
-        super(IAeModMenu.BULK_FLUID_TANK_MENU.get(), containerId);
+        super(IAeModMenu.BULK_FLUID_TANK_MENU.get(), containerId, LAYOUT);
         this.blockEntity = blockEntity;
         this.level = inv.player.level();
         this.pos = blockEntity.getBlockPos();
-        this.addPlayerInventory(inv);
-        this.addPlayerHotbar(inv);
+        addPlayerInventory(inv);
         Player var5 = inv.player;
         if (var5 instanceof ServerPlayer serverPlayer) {
             this.syncToClient(serverPlayer);
@@ -141,21 +145,5 @@ public class BulkFluidTankMenu extends AbstractContainerMenu {
 
     public boolean stillValid(@NotNull Player player) {
         return stillValid(ContainerLevelAccess.create(this.level, this.pos), player, IAeModBlock.BULK_FLUID_TANK.get());
-    }
-
-    private void addPlayerInventory(Inventory playerInventory) {
-        for(int row = 0; row < 3; ++row) {
-            for(int col = 0; col < 9; ++col) {
-                this.addSlot(new Slot(playerInventory, col + row * 9 + 9, 8 + col * 18, 104 + row * 18));
-            }
-        }
-
-    }
-
-    private void addPlayerHotbar(Inventory playerInventory) {
-        for(int col = 0; col < 9; ++col) {
-            this.addSlot(new Slot(playerInventory, col, 8 + col * 18, 162));
-        }
-
     }
 }

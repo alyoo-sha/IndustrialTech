@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "industrialtech_ore:end_osmium_ore",
+  "step": "underground_ores"
+}

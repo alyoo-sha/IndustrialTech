@@ -12,6 +12,7 @@ plugins {
 
 rootProject.name = 'industrialtech'
 
-include 'Nova-Core', 'Nova_UI'
+include 'Nova-Core', 'Nova_UI', 'Nova_Shaders'
 project(':Nova-Core').projectDir = file('modules/Nova-Core')
 project(':Nova_UI').projectDir   = file('modules/Nova_UI')
+project(':Nova_Shaders').projectDir = file('modules/Nova_Shaders')

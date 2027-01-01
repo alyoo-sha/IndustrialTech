@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cadmium_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "industrialtech_ore:cadmium_ore"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "industrialtech_ore:cadmium_ingot_from_cadmium_ore_blasting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_cadmium_ore",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "industrialtech_ore:cadmium_ingot_from_cadmium_ore_blasting"
+    ]
+  },
+  "sends_telemetry_event": false
+}
